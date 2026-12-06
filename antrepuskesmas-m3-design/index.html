@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AntrePuskesmas — Android Material Design 3 Prototype</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Prototype Studio Bar (Outside Android Device) -->
+  <header class="studio-bar" aria-label="Kontrol Prototype">
+    <div class="studio-brand">
+      <strong>AntrePuskesmas</strong>
+      <span class="studio-badge">M3 Mobile • 360×800dp</span>
+    </div>
+
+    <div class="studio-group" role="tablist" aria-label="Pilih Layar">
+      <button class="studio-btn active" data-page-jump="login">1. Login BPJS</button>
+      <button class="studio-btn" data-page-jump="home">2. Beranda</button>
+      <button class="studio-btn" data-page-jump="select">3. Pilih Poli</button>
+      <button class="studio-btn" data-page-jump="confirm">4. Konfirmasi</button>
+      <button class="studio-btn" data-page-jump="ticket">5. Tiket Live</button>
+      <button class="studio-btn" data-page-jump="profile">6. Profil</button>
+    </div>
+
+    <div class="studio-group">
+      <button class="studio-btn" id="fontScaleToggleBtn" aria-label="Ubah ukuran teks untuk lansia">Teks: Normal</button>
+      <button class="studio-btn" id="themeToggleBtn" aria-label="Ubah tema terang atau gelap">Tema: Terang</button>
+    </div>
+  </header>
+
+  <!-- Android Mobile Device Frame (360x800px) -->
+  <main class="device-stage">
+    <div class="android-device" id="androidDevice" data-theme="light" data-scale="normal">
+      <!-- Android Status Bar (28dp) -->
+      <div class="system-status-bar" aria-hidden="true">
+        <span class="tabular">09:10</span>
+        <div class="status-icons">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M2 22h20V2z"/></svg>
+          <span class="tabular">92%</span>
+        </div>
+      </div>
+
+      <!-- App Viewport -->
+      <div class="app-viewport">
+        <!-- ========================================================= -->
+        <!-- SCREEN 1: LOGIN AKUN BPJS                                 -->
+        <!-- ========================================================= -->
+        <section class="screen active" id="screen-login" aria-label="Login Akun BPJS">
+          <div class="screen-scroll login-scroll">
+            <div class="login-hero">
+              <div class="brand-emblem" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/>
+                </svg>
+              </div>
+              <h1 class="brand-name">AntrePuskesmas</h1>
+              <div class="jkn-badge">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+                </svg>
+                <span>Terintegrasi JKN / BPJS Kesehatan</span>
+              </div>
+              <p class="login-helper">
+                Masuk menggunakan email akun BPJS Kesehatan yang terdaftar.
+              </p>
+            </div>
+
+            <form class="login-form" id="loginForm" novalidate>
+              <div class="m3-field">
+                <label class="m3-label" for="emailInput">Email BPJS</label>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                  </span>
+                  <input class="m3-input has-leading" id="emailInput" type="email" value="budi.santoso@email.id" placeholder="nama@email.com" autocomplete="email" required />
+                </div>
+              </div>
+
+              <div class="m3-field">
+                <label class="m3-label" for="passwordInput">Kata Sandi</label>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                  </span>
+                  <input class="m3-input has-leading has-trailing" id="passwordInput" type="password" value="Puskesmas2026" placeholder="Masukkan kata sandi" autocomplete="current-password" required />
+                  <button class="icon-toggle-btn" type="button" id="togglePasswordBtn" aria-label="Tampilkan kata sandi" aria-pressed="false">
+                    <svg id="eyeIconShow" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="login-row-end">
+                <button type="button" class="text-link-btn" id="forgotPasswordBtn">Lupa kata sandi?</button>
+              </div>
+
+              <div class="form-error" id="loginError" role="alert"></div>
+
+              <button type="submit" class="m3-btn m3-btn-primary m3-btn-full">
+                Masuk
+              </button>
+            </form>
+
+            <div class="login-footer-info">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0 0 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74A7.93 7.93 0 0 0 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z"/>
+              </svg>
+              <p>Data Faskes 1 dan status kepesertaan BPJS Anda akan disinkronkan secara otomatis setelah masuk.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SCREEN 2: BERANDA (HOME)                                  -->
+        <!-- ========================================================= -->
+        <section class="screen" id="screen-home" aria-label="Beranda">
+          <div class="screen-scroll with-bottom-nav">
+            <header class="home-header">
+              <div>
+                <p class="home-date">Minggu, 6 Desember 2026</p>
+                <h1 class="home-greeting">Halo, Budi Santoso</h1>
+              </div>
+              <button class="avatar-btn" data-nav="profile" aria-label="Buka Profil Budi Santoso">BS</button>
+            </header>
+
+            <!-- BPJS Status & Faskes 1 Card -->
+            <article class="card bpjs-status-card">
+              <div class="card-row-between">
+                <span class="status-pill pill-success">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                  BPJS Aktif
+                </span>
+                <span class="bpjs-number tabular">No. 0001 8492 03841</span>
+              </div>
+              <div class="faskes-info">
+                <div class="faskes-name">Faskes 1: Puskesmas Kecamatan Tebet</div>
+                <div class="faskes-hours">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                  <span class="tabular">Buka: 07.30 - 15.00 WIB</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Prominent Hero CTA Card -->
+            <button class="hero-cta-card" id="homeStartQueueBtn" type="button">
+              <div class="hero-cta-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zm-7-2h2v-3h3v-2h-3V9h-2v3H9v2h3z"/>
+                </svg>
+              </div>
+              <div class="hero-cta-text">
+                <span class="hero-cta-title">Ambil Antrean Online</span>
+                <span class="hero-cta-sub">Daftar poli tanpa antre di loket</span>
+              </div>
+              <svg class="hero-cta-chevron" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+              </svg>
+            </button>
+
+            <!-- Active Queue Summary Card (Dynamic) -->
+            <div id="homeActiveQueueSlot"></div>
+
+            <!-- Jadwal Layanan Hari Ini -->
+            <section class="section-block" aria-labelledby="jadwalHeading">
+              <h2 class="section-title" id="jadwalHeading">Jadwal Layanan Hari Ini</h2>
+              <div class="card schedule-card">
+                <div class="schedule-row">
+                  <div>
+                    <div class="schedule-name">Sesi Pagi (Poli Umum, Gigi, KIA, Lansia)</div>
+                    <div class="schedule-meta">Pendaftaran online dibuka 06.00 WIB</div>
+                  </div>
+                  <span class="schedule-time tabular">08.00 – 11.30</span>
+                </div>
+                <div class="divider"></div>
+                <div class="schedule-row">
+                  <div>
+                    <div class="schedule-name">Sesi Siang (Poli Umum &amp; Gigi)</div>
+                    <div class="schedule-meta">Check-in loket maks. 14.30 WIB</div>
+                  </div>
+                  <span class="schedule-time tabular">13.00 – 15.00</span>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SCREEN 3: PILIH POLI & JADWAL                             -->
+        <!-- ========================================================= -->
+        <section class="screen" id="screen-select" aria-label="Pilih Poli dan Jadwal">
+          <header class="top-app-bar">
+            <button class="back-btn" id="selectBackBtn" type="button" aria-label="Kembali ke Beranda">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+            </button>
+            <h1 class="top-bar-title">Ambil Antrean</h1>
+          </header>
+
+          <div class="screen-scroll with-sticky-cta">
+            <!-- Section 1: Pilih Pasien -->
+            <div class="form-section">
+              <h2 class="section-title">1. Pilih Pasien</h2>
+              <div class="patient-chip-row" id="patientList" role="radiogroup" aria-label="Pilih Pasien"></div>
+            </div>
+
+            <!-- Section 2: Tanggal & Sesi -->
+            <div class="form-section">
+              <h2 class="section-title">2. Tanggal &amp; Sesi Kunjungan</h2>
+              <div class="chip-row" id="dateChipRow" role="radiogroup" aria-label="Pilih Tanggal"></div>
+              <div class="chip-row" id="sessionChipRow" role="radiogroup" aria-label="Pilih Sesi"></div>
+            </div>
+
+            <!-- Section 3: Pilih Poli -->
+            <div class="form-section">
+              <div class="section-header-row">
+                <h2 class="section-title">3. Pilih Poli Tujuan</h2>
+                <span class="live-quota-note">Kuota real-time</span>
+              </div>
+              <div class="clinic-list" id="clinicList" role="radiogroup" aria-label="Pilih Poli"></div>
+            </div>
+          </div>
+
+          <div class="sticky-bottom-bar">
+            <button class="m3-btn m3-btn-primary m3-btn-full" id="selectNextBtn" type="button">
+              Lanjut
+            </button>
+          </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SCREEN 4: KONFIRMASI ANTREAN                              -->
+        <!-- ========================================================= -->
+        <section class="screen" id="screen-confirm" aria-label="Konfirmasi Antrean">
+          <header class="top-app-bar">
+            <button class="back-btn" id="confirmBackBtn" type="button" aria-label="Kembali ke Pilih Poli">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+            </button>
+            <h1 class="top-bar-title">Konfirmasi Antrean</h1>
+          </header>
+
+          <div class="screen-scroll with-sticky-cta">
+            <div class="card summary-card" id="confirmSummaryCard"></div>
+
+            <div class="m3-field" style="margin-top: 16px;">
+              <label class="m3-label" for="complaintInput">Keluhan Singkat (Opsional)</label>
+              <textarea class="m3-textarea" id="complaintInput" rows="3" placeholder="Contoh: Demam dan batuk sejak 2 hari lalu"></textarea>
+            </div>
+
+            <div class="notice-box" role="note">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+              </svg>
+              <p>Harap lakukan scan QR Check-in di loket Puskesmas minimal 15 menit sebelum giliran.</p>
+            </div>
+          </div>
+
+          <div class="sticky-bottom-bar">
+            <button class="m3-btn m3-btn-primary m3-btn-full" id="confirmSubmitBtn" type="button">
+              Konfirmasi &amp; Ambil Nomor
+            </button>
+          </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SCREEN 5: TIKET & LIVE QUEUE                              -->
+        <!-- ========================================================= -->
+        <section class="screen" id="screen-ticket" aria-label="Tiket Antrean">
+          <header class="top-app-bar top-bar-spread">
+            <h1 class="top-bar-title">Tiket Antrean</h1>
+            <span class="status-pill pill-mint">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM10 17l-3.5-3.5 1.41-1.41L10 14.17 15.18 9l1.41 1.41L10 17z"/></svg>
+              Tersimpan Offline
+            </span>
+          </header>
+
+          <div class="screen-scroll with-bottom-nav" id="ticketScreenBody"></div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SCREEN 6: RIWAYAT & PROFIL                                -->
+        <!-- ========================================================= -->
+        <section class="screen" id="screen-profile" aria-label="Riwayat dan Profil">
+          <header class="top-app-bar">
+            <h1 class="top-bar-title">Profil &amp; Riwayat</h1>
+          </header>
+
+          <div class="screen-scroll with-bottom-nav">
+            <!-- Virtual BPJS Card Preview -->
+            <article class="virtual-bpjs-card">
+              <div class="vbpjs-top">
+                <span class="vbpjs-brand">Kartu Digital JKN-KIS</span>
+                <span class="vbpjs-active-chip">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                  BPJS Aktif
+                </span>
+              </div>
+              <div class="vbpjs-name">Budi Santoso</div>
+              <div class="vbpjs-meta">BPJS Aktif • Kelas 2 • No. <span class="tabular">0001 8492 03841</span></div>
+              <div class="vbpjs-faskes">Faskes 1: Puskesmas Kecamatan Tebet</div>
+            </article>
+
+            <!-- Anggota Keluarga (1 KK) -->
+            <section class="section-block">
+              <div class="section-header-row">
+                <h2 class="section-title">Anggota Keluarga (1 KK)</h2>
+                <button class="text-action-btn" id="addFamilyBtn" type="button">+ Tambah</button>
+              </div>
+              <div class="card list-card" id="familyMemberList"></div>
+            </section>
+
+            <!-- Riwayat Kunjungan -->
+            <section class="section-block">
+              <h2 class="section-title">Riwayat Kunjungan</h2>
+              <div class="card list-card" id="visitHistoryList"></div>
+            </section>
+
+            <button class="m3-btn m3-btn-outlined m3-btn-full" id="logoutBtn" type="button" style="margin-top: 8px;">
+              Keluar dari Akun
+            </button>
+          </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- M3 BOTTOM NAVIGATION BAR (3 TABS)                         -->
+        <!-- ========================================================= -->
+        <nav class="bottom-nav hidden" id="bottomNav" aria-label="Navigasi Utama">
+          <button class="bnav-item active" data-nav="home" type="button">
+            <span class="bnav-pill">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            </span>
+            <span class="bnav-label">Beranda</span>
+          </button>
+          <button class="bnav-item" data-nav="ticket" type="button">
+            <span class="bnav-pill">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M22 10V6c0-1.11-.9-2-2-2H4c-1.1 0-1.99.89-1.99 2v4c1.1 0 1.99.9 1.99 2s-.89 2-2 2v4c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2v-4c-1.1 0-2-.9-2-2s.9-2 2-2zm-9 7.5h-2v-2h2v2zm0-4.5h-2v-2h2v2zm0-4.5h-2v-2h2v2z"/></svg>
+            </span>
+            <span class="bnav-label">Antrean</span>
+          </button>
+          <button class="bnav-item" data-nav="profile" type="button">
+            <span class="bnav-pill">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+            </span>
+            <span class="bnav-label">Profil</span>
+          </button>
+        </nav>
+
+        <!-- Modal Dialog Layer -->
+        <div class="modal-backdrop hidden" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+          <div class="modal-card">
+            <h2 class="modal-title" id="modalTitle">Konfirmasi</h2>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-actions" id="modalActions"></div>
+          </div>
+        </div>
+
+        <!-- Snackbar -->
+        <div class="snackbar hidden" id="snackbar" role="status" aria-live="polite"></div>
+      </div>
+
+      <!-- Android Gesture Bar (16dp) -->
+      <div class="system-gesture-bar" aria-hidden="true">
+        <span class="gesture-pill"></span>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800">
+<rect x="0" y="0" width="360" height="800" fill="#F8FAFC" id="Background"/>
+<g id="AndroidStatusBar">
+<rect x="0" y="0" width="360" height="28" fill="#FFFFFF"/>
+<text x="18" y="18" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="start">09:10</text>
+<text x="342" y="18" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="end">Wi-Fi  •  92%</text>
+</g>
+<g id="AndroidGestureBar">
+<rect x="0" y="784" width="360" height="16" fill="#FFFFFF"/>
+<rect x="132" y="790" width="96" height="4" fill="#94A3B8" rx="2"/>
+</g>
+<g id="TopAppBar">
+<rect x="0" y="28" width="360" height="56" fill="#FFFFFF"/>
+<line x1="0" y1="84" x2="360" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<g transform="translate(16,45) scale(0.9)"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z" fill="#0F172A"/></g>
+<text x="52" y="62" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Ambil Antrean</text>
+</g>
+<g id="Screen_03_PilihPoli">
+<text x="16" y="110" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">1. Pilih Pasien</text>
+<rect x="16" y="122" width="160" height="62" fill="#CCFBF1" rx="12" stroke="#0D9488" stroke-width="1.8"/>
+<text x="28" y="147" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#115E59" text-anchor="start">Budi Santoso</text>
+<text x="28" y="167" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#115E59" text-anchor="start">(Diri Sendiri)</text>
+<rect x="184" y="122" width="160" height="62" fill="#FFFFFF" rx="12" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="196" y="147" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Siti Aminah</text>
+<text x="196" y="167" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="start">(Ibu - 1 KK)</text>
+<text x="16" y="212" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">2. Tanggal &amp; Sesi Kunjungan</text>
+<rect x="16" y="224" width="160" height="44" fill="#CCFBF1" rx="12" stroke="#0D9488" stroke-width="1.8"/>
+<text x="96" y="251" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#115E59" text-anchor="middle">Hari Ini, 6 Des</text>
+<rect x="184" y="224" width="160" height="44" fill="#FFFFFF" rx="12" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="264" y="251" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">Besok, 7 Des</text>
+<rect x="16" y="276" width="160" height="50" fill="#CCFBF1" rx="12" stroke="#0D9488" stroke-width="1.8"/>
+<text x="96" y="298" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#115E59" text-anchor="middle">Sesi Pagi</text>
+<text x="96" y="315" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#115E59" text-anchor="middle">08.00-11.30</text>
+<rect x="184" y="276" width="160" height="50" fill="#FFFFFF" rx="12" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="264" y="298" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">Sesi Siang</text>
+<text x="264" y="315" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle">13.00-15.00</text>
+<text x="16" y="354" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">3. Pilih Poli Tujuan</text>
+<text x="344" y="354" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F766E" text-anchor="end">Kuota real-time</text>
+<rect x="16" y="368" width="328" height="68" fill="#CCFBF1" rx="16" stroke="#0D9488" stroke-width="1.8"/>
+<text x="30" y="396" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">Poli Umum</text>
+<text x="30" y="416" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">dr. Ratna Dewi</text>
+<g id="Pill_Tersisa 8 kuota"><rect x="226" y="384" width="104" height="24" fill="#CCFBF1" rx="12"/><text x="278.0" y="400.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#115E59" text-anchor="middle">Tersisa 8 kuota</text></g>
+<rect x="16" y="446" width="328" height="68" fill="#FFFFFF" rx="16" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="30" y="474" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">Poli Gigi</text>
+<text x="30" y="494" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">drg. Hendra Wijaya</text>
+<g id="Pill_Tersisa 3 kuota"><rect x="226" y="462" width="104" height="24" fill="#FEF3C7" rx="12"/><text x="278.0" y="478.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#92400E" text-anchor="middle">Tersisa 3 kuota</text></g>
+<rect x="16" y="524" width="328" height="68" fill="#FFFFFF" rx="16" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="30" y="552" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">Poli KIA (Ibu &amp; Anak)</text>
+<text x="30" y="572" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Bidan Lestari, S.Tr.Keb</text>
+<g id="Pill_Tersisa 6 kuota"><rect x="226" y="540" width="104" height="24" fill="#CCFBF1" rx="12"/><text x="278.0" y="556.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#115E59" text-anchor="middle">Tersisa 6 kuota</text></g>
+<rect x="16" y="602" width="328" height="84" fill="#F1F5F9" rx="16" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="30" y="630" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#475569" text-anchor="start">Poli Lansia</text>
+<text x="30" y="650" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">dr. Agus Pratama</text>
+<g id="Pill_Kuota Penuh"><rect x="236" y="618" width="94" height="24" fill="#FEE2E2" rx="12"/><text x="283.0" y="634.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#991B1B" text-anchor="middle">Kuota Penuh</text></g>
+<text x="330" y="666" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F766E" text-anchor="end">Cek Jadwal Besok</text>
+<rect x="0" y="710" width="360" height="74" fill="#FFFFFF"/>
+<line x1="0" y1="710" x2="360" y2="710" stroke="#E2E8F0" stroke-width="1"/>
+<g id="Btn_Lanjut"><rect x="16" y="722" width="328" height="50" fill="#0D9488" rx="14"/><text x="180.0" y="752.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Lanjut</text></g>
+</g>
+</svg>

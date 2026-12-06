@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800">
+<rect x="0" y="0" width="360" height="800" fill="#F8FAFC" id="Background"/>
+<g id="AndroidStatusBar">
+<rect x="0" y="0" width="360" height="28" fill="#FFFFFF"/>
+<text x="18" y="18" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="start">09:10</text>
+<text x="342" y="18" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="end">Wi-Fi  •  92%</text>
+</g>
+<g id="BottomNavigationBar">
+<rect x="0" y="712" width="360" height="72" fill="#FFFFFF"/>
+<line x1="0" y1="712" x2="360" y2="712" stroke="#E2E8F0" stroke-width="1"/>
+<g id="Tab_Beranda">
+<g transform="translate(50,727) scale(0.83)"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" fill="#475569"/></g>
+<text x="60" y="769" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Beranda</text>
+</g>
+<g id="Tab_Antrean">
+<rect x="152" y="722" width="56" height="30" fill="#CCFBF1" rx="15"/>
+<g transform="translate(170,727) scale(0.83)"><path d="M22 10V6c0-1.11-.9-2-2-2H4c-1.1 0-1.99.89-1.99 2v4c1.1 0 1.99.9 1.99 2s-.89 2-2 2v4c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2v-4c-1.1 0-2-.9-2-2s.9-2 2-2zm-9 7.5h-2v-2h2v2zm0-4.5h-2v-2h2v2zm0-4.5h-2v-2h2v2z" fill="#115E59"/></g>
+<text x="180" y="769" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F766E" text-anchor="middle">Antrean</text>
+</g>
+<g id="Tab_Profil">
+<g transform="translate(290,727) scale(0.83)"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" fill="#475569"/></g>
+<text x="300" y="769" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Profil</text>
+</g>
+</g>
+<g id="AndroidGestureBar">
+<rect x="0" y="784" width="360" height="16" fill="#FFFFFF"/>
+<rect x="132" y="790" width="96" height="4" fill="#94A3B8" rx="2"/>
+</g>
+<g id="TopAppBar">
+<rect x="0" y="28" width="360" height="56" fill="#FFFFFF"/>
+<line x1="0" y1="84" x2="360" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="62" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Tiket Antrean</text>
+<g id="Pill_Tersimpan Offline"><rect x="212" y="43" width="132" height="26" fill="#CCFBF1" rx="13"/><g transform="translate(221,49.0) scale(0.58)"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM10 17l-3.5-3.5 1.41-1.41L10 14.17 15.18 9l1.41 1.41L10 17z" fill="#115E59"/></g><text x="240" y="60.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#115E59" text-anchor="start">Tersimpan Offline</text></g>
+</g>
+<g id="Screen_05_Tiket">
+<rect x="16" y="100" width="328" height="528" fill="#FFFFFF" rx="16" stroke="#E2E8F0" stroke-width="1"/>
+<text x="180" y="128" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">Nomor Antrean Anda</text>
+<text x="180" y="180" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#0F766E" text-anchor="middle">A-019</text>
+<text x="180" y="208" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">Poli Umum • Budi Santoso</text>
+<text x="180" y="228" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">Puskesmas Kecamatan Tebet • Minggu, 6 Des</text>
+<rect x="32" y="246" width="142" height="62" fill="#F1F5F9" rx="12"/>
+<text x="103" y="268" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle">Sedang Dilayani</text>
+<text x="103" y="294" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A" text-anchor="middle">A-012</text>
+<rect x="186" y="246" width="142" height="62" fill="#F1F5F9" rx="12"/>
+<text x="257" y="268" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="middle">Estimasi Tunggu</text>
+<text x="257" y="294" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A" text-anchor="middle">±25 Menit</text>
+<line x1="32" y1="330" x2="328" y2="330" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="6,5"/>
+<circle cx="16" cy="330" r="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="344" cy="330" r="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<g id="Pill_Belum Check-in di "><rect x="86" y="350" width="188" height="28" fill="#FEF3C7" rx="14"/><g transform="translate(95,357.0) scale(0.58)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" fill="#92400E"/></g><text x="114" y="368.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#92400E" text-anchor="start">Belum Check-in di Lokasi</text></g>
+<g id="QRCode" transform="translate(109,392)">
+<rect x="0" y="0" width="142" height="142" fill="#FFFFFF" rx="12" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="8" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="14" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="38" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="98" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="110" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="122" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="8" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="14" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="14" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="14" width="6" height="6" fill="#0F172A"/>
+<rect x="62" y="14" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="14" width="6" height="6" fill="#0F172A"/>
+<rect x="74" y="14" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="14" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="14" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="20" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="20" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="20" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="20" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="20" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="20" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="20" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="20" width="6" height="6" fill="#0F172A"/>
+<rect x="110" y="20" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="20" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="20" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="74" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="110" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="26" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="74" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="110" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="32" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="38" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="38" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="38" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="38" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="14" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="38" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="98" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="110" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="122" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="44" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="50" width="6" height="6" fill="#0F172A"/>
+<rect x="62" y="50" width="6" height="6" fill="#0F172A"/>
+<rect x="14" y="56" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="56" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="56" width="6" height="6" fill="#0F172A"/>
+<rect x="38" y="56" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="56" width="6" height="6" fill="#0F172A"/>
+<rect x="62" y="56" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="56" width="6" height="6" fill="#0F172A"/>
+<rect x="74" y="56" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="56" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="14" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="62" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="74" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="122" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="62" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="14" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="50" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="86" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="122" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="68" width="6" height="6" fill="#0F172A"/>
+<rect x="14" y="74" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="74" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="74" width="6" height="6" fill="#0F172A"/>
+<rect x="38" y="74" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="74" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="74" width="6" height="6" fill="#0F172A"/>
+<rect x="62" y="74" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="74" width="6" height="6" fill="#0F172A"/>
+<rect x="86" y="74" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="74" width="6" height="6" fill="#0F172A"/>
+<rect x="98" y="74" width="6" height="6" fill="#0F172A"/>
+<rect x="14" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="38" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="50" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="86" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="98" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="80" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="86" width="6" height="6" fill="#0F172A"/>
+<rect x="74" y="86" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="86" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="86" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="86" width="6" height="6" fill="#0F172A"/>
+<rect x="110" y="86" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="14" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="38" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="62" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="86" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="110" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="122" y="92" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="62" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="74" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="110" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="122" y="98" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="62" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="74" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="98" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="104" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="62" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="74" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="86" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="110" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="110" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="62" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="74" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="86" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="98" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="104" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="116" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="62" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="80" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="86" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="98" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="122" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="122" width="6" height="6" fill="#0F172A"/>
+<rect x="8" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="14" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="20" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="26" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="32" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="38" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="44" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="56" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="68" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="86" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="92" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="98" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="110" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="116" y="128" width="6" height="6" fill="#0F172A"/>
+<rect x="128" y="128" width="6" height="6" fill="#0F172A"/>
+</g>
+<text x="180" y="560" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#475569" text-anchor="middle">Tunjukkan QR ini ke mesin anjungan atau</text>
+<text x="180" y="579" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#475569" text-anchor="middle">loket Puskesmas untuk check-in</text>
+<g id="Btn_Batalkan Antrean"><rect x="16" y="644" width="328" height="50" fill="#FFFFFF" rx="14" stroke="#DC2626" stroke-width="1.5"/><text x="180.0" y="674.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#DC2626" text-anchor="middle">Batalkan Antrean</text></g>
+</g>
+</svg>

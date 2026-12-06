@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800">
+<rect x="0" y="0" width="360" height="800" fill="#F8FAFC" id="Background"/>
+<g id="AndroidStatusBar">
+<rect x="0" y="0" width="360" height="28" fill="#FFFFFF"/>
+<text x="18" y="18" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="start">09:10</text>
+<text x="342" y="18" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="end">Wi-Fi  •  92%</text>
+</g>
+<g id="BottomNavigationBar">
+<rect x="0" y="712" width="360" height="72" fill="#FFFFFF"/>
+<line x1="0" y1="712" x2="360" y2="712" stroke="#E2E8F0" stroke-width="1"/>
+<g id="Tab_Beranda">
+<rect x="32" y="722" width="56" height="30" fill="#CCFBF1" rx="15"/>
+<g transform="translate(50,727) scale(0.83)"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" fill="#115E59"/></g>
+<text x="60" y="769" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F766E" text-anchor="middle">Beranda</text>
+</g>
+<g id="Tab_Antrean">
+<g transform="translate(170,727) scale(0.83)"><path d="M22 10V6c0-1.11-.9-2-2-2H4c-1.1 0-1.99.89-1.99 2v4c1.1 0 1.99.9 1.99 2s-.89 2-2 2v4c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2v-4c-1.1 0-2-.9-2-2s.9-2 2-2zm-9 7.5h-2v-2h2v2zm0-4.5h-2v-2h2v2zm0-4.5h-2v-2h2v2z" fill="#475569"/></g>
+<text x="180" y="769" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Antrean</text>
+</g>
+<g id="Tab_Profil">
+<g transform="translate(290,727) scale(0.83)"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" fill="#475569"/></g>
+<text x="300" y="769" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Profil</text>
+</g>
+</g>
+<g id="AndroidGestureBar">
+<rect x="0" y="784" width="360" height="16" fill="#FFFFFF"/>
+<rect x="132" y="790" width="96" height="4" fill="#94A3B8" rx="2"/>
+</g>
+<g id="Screen_02_Beranda">
+<text x="16" y="56" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#475569" text-anchor="start">Minggu, 6 Desember 2026</text>
+<text x="16" y="82" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#0F172A" text-anchor="start">Halo, Budi Santoso</text>
+<circle cx="320" cy="68" r="22" fill="#0D9488" stroke="#CCFBF1" stroke-width="2.5"/>
+<text x="320" y="73" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">BS</text>
+<rect x="16" y="104" width="328" height="126" fill="#FFFFFF" rx="16" stroke="#E2E8F0" stroke-width="1"/>
+<g id="Pill_BPJS Aktif"><rect x="30" y="118" width="98" height="26" fill="#DCFCE7" rx="13"/><g transform="translate(39,124.0) scale(0.58)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="#15803D"/></g><text x="58" y="135.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#15803D" text-anchor="start">BPJS Aktif</text></g>
+<text x="330" y="136" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="end">No. 0001 8492 03841</text>
+<line x1="30" y1="158" x2="330" y2="158" stroke="#E2E8F0" stroke-width="1"/>
+<text x="30" y="182" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">Faskes 1: Puskesmas Kecamatan Tebet</text>
+<g transform="translate(30,194) scale(0.68)"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" fill="#0F766E"/></g>
+<text x="52" y="208" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#475569" text-anchor="start">Buka: 07.30 - 15.00 WIB</text>
+<rect x="16" y="246" width="328" height="78" fill="#0D9488" rx="16" id="HeroCTA_AmbilAntrean"/>
+<rect x="30" y="261" width="48" height="48" fill="#1CA599" rx="12"/>
+<g transform="translate(42,273) scale(1.0)"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zm-7-2h2v-3h3v-2h-3V9h-2v3H9v2h3z" fill="#FFFFFF"/></g>
+<text x="92" y="281" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="start">Ambil Antrean Online</text>
+<text x="92" y="301" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#E6FFFA" text-anchor="start">Daftar poli tanpa antre di loket</text>
+<g transform="translate(314,274) scale(0.95)"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" fill="#FFFFFF"/></g>
+<rect x="16" y="340" width="328" height="102" fill="#CCFBF1" rx="16" stroke="#5EEAD4" stroke-width="1"/>
+<text x="30" y="362" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#115E59" text-anchor="start">ANTREAN AKTIF</text>
+<text x="330" y="362" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#115E59" text-anchor="end">Belum Check-in</text>
+<text x="30" y="386" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#115E59" text-anchor="start">Antrean Hari Ini: A-019 • Poli Umum</text>
+<text x="30" y="405" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#115E59" text-anchor="start">Estimasi 25 menit</text>
+<text x="30" y="428" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F766E" text-anchor="start">Lihat Tiket &amp; QR Check-in</text>
+<text x="16" y="474" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Jadwal Layanan Hari Ini</text>
+<rect x="16" y="488" width="328" height="134" fill="#FFFFFF" rx="16" stroke="#E2E8F0" stroke-width="1"/>
+<text x="30" y="514" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="start">Sesi Pagi (Umum, Gigi, KIA, Lansia)</text>
+<text x="30" y="533" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Pendaftaran online dibuka 06.00 WIB</text>
+<text x="330" y="514" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F766E" text-anchor="end">08.00-11.30</text>
+<line x1="30" y1="554" x2="330" y2="554" stroke="#E2E8F0" stroke-width="1"/>
+<text x="30" y="578" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="start">Sesi Siang (Poli Umum &amp; Gigi)</text>
+<text x="30" y="597" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Check-in loket maks. 14.30 WIB</text>
+<text x="330" y="578" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F766E" text-anchor="end">13.00-15.00</text>
+</g>
+</svg>

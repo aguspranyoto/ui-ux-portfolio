@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800">
+<rect x="0" y="0" width="360" height="800" fill="#F8FAFC" id="Background"/>
+<g id="AndroidStatusBar">
+<rect x="0" y="0" width="360" height="28" fill="#FFFFFF"/>
+<text x="18" y="18" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="start">09:10</text>
+<text x="342" y="18" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="end">Wi-Fi  •  92%</text>
+</g>
+<g id="BottomNavigationBar">
+<rect x="0" y="712" width="360" height="72" fill="#FFFFFF"/>
+<line x1="0" y1="712" x2="360" y2="712" stroke="#E2E8F0" stroke-width="1"/>
+<g id="Tab_Beranda">
+<g transform="translate(50,727) scale(0.83)"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" fill="#475569"/></g>
+<text x="60" y="769" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Beranda</text>
+</g>
+<g id="Tab_Antrean">
+<g transform="translate(170,727) scale(0.83)"><path d="M22 10V6c0-1.11-.9-2-2-2H4c-1.1 0-1.99.89-1.99 2v4c1.1 0 1.99.9 1.99 2s-.89 2-2 2v4c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2v-4c-1.1 0-2-.9-2-2s.9-2 2-2zm-9 7.5h-2v-2h2v2zm0-4.5h-2v-2h2v2zm0-4.5h-2v-2h2v2z" fill="#475569"/></g>
+<text x="180" y="769" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Antrean</text>
+</g>
+<g id="Tab_Profil">
+<rect x="272" y="722" width="56" height="30" fill="#CCFBF1" rx="15"/>
+<g transform="translate(290,727) scale(0.83)"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" fill="#115E59"/></g>
+<text x="300" y="769" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F766E" text-anchor="middle">Profil</text>
+</g>
+</g>
+<g id="AndroidGestureBar">
+<rect x="0" y="784" width="360" height="16" fill="#FFFFFF"/>
+<rect x="132" y="790" width="96" height="4" fill="#94A3B8" rx="2"/>
+</g>
+<g id="TopAppBar">
+<rect x="0" y="28" width="360" height="56" fill="#FFFFFF"/>
+<line x1="0" y1="84" x2="360" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="62" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Profil &amp; Riwayat</text>
+</g>
+<g id="Screen_06_Profil">
+<rect x="16" y="100" width="328" height="138" fill="#0D9488" rx="16" id="VirtualBPJSCard"/>
+<text x="34" y="126" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#CCFBF1" text-anchor="start">Kartu Digital JKN-KIS</text>
+<g id="Pill_BPJS Aktif"><rect x="232" y="110" width="96" height="24" fill="#1CA599" rx="12"/><g transform="translate(241,115.0) scale(0.58)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="#FFFFFF"/></g><text x="260" y="126.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">BPJS Aktif</text></g>
+<text x="34" y="162" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="start">Budi Santoso</text>
+<text x="34" y="184" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E6FFFA" text-anchor="start">BPJS Aktif • Kelas 2 • 0001 8492 03841</text>
+<line x1="34" y1="200" x2="326" y2="200" stroke="#2DD4BF" stroke-width="1"/>
+<text x="34" y="222" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">Faskes 1: Puskesmas Kecamatan Tebet</text>
+<text x="16" y="270" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Anggota Keluarga (1 KK)</text>
+<text x="344" y="270" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F766E" text-anchor="end">+ Tambah</text>
+<rect x="16" y="284" width="328" height="132" fill="#FFFFFF" rx="16" stroke="#E2E8F0" stroke-width="1"/>
+<text x="32" y="312" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Budi Santoso</text>
+<text x="32" y="332" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Kepala Keluarga • 0001 8492 03841</text>
+<g id="Pill_Aktif"><rect x="276" y="304" width="52" height="24" fill="#CCFBF1" rx="12"/><text x="302.0" y="320.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#115E59" text-anchor="middle">Aktif</text></g>
+<line x1="16" y1="350" x2="344" y2="350" stroke="#E2E8F0" stroke-width="1"/>
+<text x="32" y="378" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Siti Aminah</text>
+<text x="32" y="398" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Ibu • 1 KK • 0001 8492 03842</text>
+<g id="Pill_Aktif"><rect x="276" y="370" width="52" height="24" fill="#CCFBF1" rx="12"/><text x="302.0" y="386.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#115E59" text-anchor="middle">Aktif</text></g>
+<text x="16" y="448" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Riwayat Kunjungan</text>
+<rect x="16" y="462" width="328" height="132" fill="#FFFFFF" rx="16" stroke="#E2E8F0" stroke-width="1"/>
+<text x="32" y="490" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Poli Umum</text>
+<text x="32" y="510" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">18 Nov 2026 • Budi Santoso</text>
+<g id="Pill_Selesai"><rect x="250" y="482" width="78" height="24" fill="#DCFCE7" rx="12"/><g transform="translate(259,487.0) scale(0.58)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="#15803D"/></g><text x="278" y="498.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#15803D" text-anchor="start">Selesai</text></g>
+<line x1="16" y1="528" x2="344" y2="528" stroke="#E2E8F0" stroke-width="1"/>
+<text x="32" y="556" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Poli Gigi</text>
+<text x="32" y="576" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">04 Okt 2026 • Budi Santoso</text>
+<g id="Pill_Selesai"><rect x="250" y="548" width="78" height="24" fill="#DCFCE7" rx="12"/><g transform="translate(259,553.0) scale(0.58)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="#15803D"/></g><text x="278" y="564.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#15803D" text-anchor="start">Selesai</text></g>
+<g id="Btn_Keluar dari Akun"><rect x="16" y="616" width="328" height="48" fill="#FFFFFF" rx="14" stroke="#94A3B8" stroke-width="1.5"/><text x="180.0" y="645.0" font-family="Plus Jakarta Sans, Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">Keluar dari Akun</text></g>
+</g>
+</svg>
