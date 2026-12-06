@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="800" viewBox="0 0 390 800">
+<rect x="0" y="0" width="390" height="800" fill="#F7FAF8" id="SurfaceBackground"/>
+<g id="AndroidStatusBar">
+<rect x="0" y="0" width="390" height="28" fill="#F1F5F3"/>
+<text x="16" y="18" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#3F4946" text-anchor="start">08:15</text>
+<text x="374" y="18" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#3F4946" text-anchor="end">Wi-Fi • 94%</text>
+</g>
+<g id="AndroidGestureBar">
+<rect x="0" y="782" width="390" height="18" fill="#F1F5F3"/>
+<rect x="141" y="789" width="108" height="4" fill="#6F7976" rx="2"/>
+</g>
+<g id="CompactLogin">
+<rect x="16" y="44" width="358" height="722" fill="#FFFFFF" rx="22" stroke="#BFC9C5" stroke-width="1"/>
+<rect x="34" y="64" width="44" height="44" fill="#006B5B" rx="12"/>
+<g transform="translate(45,75) scale(0.88)"><path d="M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.9 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4z" fill="#FFFFFF"/></g>
+<text x="90" y="84" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#171D1B" text-anchor="start">Kopi Nusantara</text>
+<text x="90" y="102" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3F4946" text-anchor="start">Cabang Kemang • Shift Pagi</text>
+<rect x="34" y="126" width="322" height="54" fill="#9CF4DE" rx="14" stroke="#006B5B" stroke-width="1"/>
+<text x="50" y="150" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#00201A" text-anchor="start">Kasir: Rina Sari</text>
+<text x="50" y="168" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3F4946" text-anchor="start">Modal Awal: Rp 500.000</text>
+<text x="195" y="214" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#171D1B" text-anchor="middle">Masukkan PIN Kasir</text>
+<rect x="105" y="230" width="14" height="14" fill="#006B5B" rx="7" stroke="#006B5B" stroke-width="2"/>
+<rect x="139" y="230" width="14" height="14" fill="#006B5B" rx="7" stroke="#006B5B" stroke-width="2"/>
+<rect x="173" y="230" width="14" height="14" fill="#006B5B" rx="7" stroke="#006B5B" stroke-width="2"/>
+<rect x="207" y="230" width="14" height="14" fill="#006B5B" rx="7" stroke="#006B5B" stroke-width="2"/>
+<rect x="241" y="230" width="14" height="14" fill="none" rx="7" stroke="#6F7976" stroke-width="2"/>
+<rect x="275" y="230" width="14" height="14" fill="none" rx="7" stroke="#6F7976" stroke-width="2"/>
+<rect x="34" y="276" width="102" height="60" fill="#F1F5F3" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="85" y="313" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#171D1B" text-anchor="middle">1</text>
+<rect x="144" y="276" width="102" height="60" fill="#F1F5F3" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="195" y="313" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#171D1B" text-anchor="middle">2</text>
+<rect x="254" y="276" width="102" height="60" fill="#F1F5F3" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="305" y="313" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#171D1B" text-anchor="middle">3</text>
+<rect x="34" y="348" width="102" height="60" fill="#F1F5F3" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="85" y="385" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#171D1B" text-anchor="middle">4</text>
+<rect x="144" y="348" width="102" height="60" fill="#F1F5F3" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="195" y="385" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#171D1B" text-anchor="middle">5</text>
+<rect x="254" y="348" width="102" height="60" fill="#F1F5F3" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="305" y="385" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#171D1B" text-anchor="middle">6</text>
+<rect x="34" y="420" width="102" height="60" fill="#F1F5F3" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="85" y="457" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#171D1B" text-anchor="middle">7</text>
+<rect x="144" y="420" width="102" height="60" fill="#F1F5F3" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="195" y="457" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#171D1B" text-anchor="middle">8</text>
+<rect x="254" y="420" width="102" height="60" fill="#F1F5F3" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="305" y="457" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#171D1B" text-anchor="middle">9</text>
+<rect x="34" y="492" width="102" height="60" fill="#EBF0EE" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="85" y="529" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#3F4946" text-anchor="middle">Demo</text>
+<rect x="144" y="492" width="102" height="60" fill="#F1F5F3" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="195" y="529" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#171D1B" text-anchor="middle">0</text>
+<rect x="254" y="492" width="102" height="60" fill="#EBF0EE" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="305" y="529" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#3F4946" text-anchor="middle">Hapus</text>
+<g id="Button_Buka Shift &amp; Masuk K"><rect x="34" y="686" width="322" height="56" fill="#006B5B" rx="28"/><text x="195.0" y="719.0" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Buka Shift &amp; Masuk Kasir</text></g>
+</g>
+</svg>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="800" viewBox="0 0 768 800">
+<rect x="0" y="0" width="768" height="800" fill="#F7FAF8" id="SurfaceBackground"/>
+<g id="AndroidStatusBar">
+<rect x="0" y="0" width="768" height="28" fill="#F1F5F3"/>
+<text x="16" y="18" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#3F4946" text-anchor="start">08:15 • Min, 6 Des</text>
+<text x="752" y="18" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#3F4946" text-anchor="end">Sinkron • Wi-Fi • 94%</text>
+</g>
+<g id="AndroidGestureBar">
+<rect x="0" y="782" width="768" height="18" fill="#F1F5F3"/>
+<rect x="330" y="789" width="108" height="4" fill="#6F7976" rx="2"/>
+</g>
+<g id="MediumLoginCard">
+<rect x="124" y="52" width="520" height="706" fill="#FFFFFF" rx="24" stroke="#BFC9C5" stroke-width="1"/>
+<rect x="152" y="76" width="48" height="48" fill="#006B5B" rx="14"/>
+<g transform="translate(165,89) scale(0.92)"><path d="M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.9 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4z" fill="#FFFFFF"/></g>
+<text x="214" y="98" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#171D1B" text-anchor="start">Kopi Nusantara</text>
+<text x="214" y="118" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#3F4946" text-anchor="start">Cabang Kemang • Shift Pagi (07:00 – 15:00)</text>
+<text x="152" y="156" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#3F4946" text-anchor="start">Kasir Bertugas &amp; Modal Awal</text>
+<rect x="152" y="168" width="224" height="54" fill="#9CF4DE" rx="14" stroke="#006B5B" stroke-width="1"/>
+<text x="168" y="192" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#00201A" text-anchor="start">Rina Sari</text>
+<text x="168" y="210" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3F4946" text-anchor="start">Kasir Senior</text>
+<rect x="390" y="168" width="226" height="54" fill="#FFFFFF" rx="14" stroke="#6F7976" stroke-width="1"/>
+<text x="406" y="188" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#3F4946" text-anchor="start">Modal Awal (Rp)</text>
+<text x="406" y="210" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#171D1B" text-anchor="start">500.000</text>
+<text x="384" y="260" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#171D1B" text-anchor="middle">Masukkan 6 Digit PIN Kasir</text>
+<rect x="286" y="276" width="16" height="16" fill="#006B5B" rx="8" stroke="#006B5B" stroke-width="2"/>
+<rect x="322" y="276" width="16" height="16" fill="#006B5B" rx="8" stroke="#006B5B" stroke-width="2"/>
+<rect x="358" y="276" width="16" height="16" fill="#006B5B" rx="8" stroke="#006B5B" stroke-width="2"/>
+<rect x="394" y="276" width="16" height="16" fill="#006B5B" rx="8" stroke="#006B5B" stroke-width="2"/>
+<rect x="430" y="276" width="16" height="16" fill="none" rx="8" stroke="#6F7976" stroke-width="2"/>
+<rect x="466" y="276" width="16" height="16" fill="none" rx="8" stroke="#6F7976" stroke-width="2"/>
+<rect x="152" y="324" width="148" height="62" fill="#F1F5F3" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="226" y="362" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#171D1B" text-anchor="middle">1</text>
+<rect x="310" y="324" width="148" height="62" fill="#F1F5F3" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="384" y="362" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#171D1B" text-anchor="middle">2</text>
+<rect x="468" y="324" width="148" height="62" fill="#F1F5F3" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="542" y="362" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#171D1B" text-anchor="middle">3</text>
+<rect x="152" y="398" width="148" height="62" fill="#F1F5F3" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="226" y="436" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#171D1B" text-anchor="middle">4</text>
+<rect x="310" y="398" width="148" height="62" fill="#F1F5F3" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="384" y="436" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#171D1B" text-anchor="middle">5</text>
+<rect x="468" y="398" width="148" height="62" fill="#F1F5F3" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="542" y="436" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#171D1B" text-anchor="middle">6</text>
+<rect x="152" y="472" width="148" height="62" fill="#F1F5F3" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="226" y="510" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#171D1B" text-anchor="middle">7</text>
+<rect x="310" y="472" width="148" height="62" fill="#F1F5F3" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="384" y="510" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#171D1B" text-anchor="middle">8</text>
+<rect x="468" y="472" width="148" height="62" fill="#F1F5F3" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="542" y="510" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#171D1B" text-anchor="middle">9</text>
+<rect x="152" y="546" width="148" height="62" fill="#EBF0EE" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="226" y="584" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#3F4946" text-anchor="middle">Demo</text>
+<rect x="310" y="546" width="148" height="62" fill="#F1F5F3" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="384" y="584" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#171D1B" text-anchor="middle">0</text>
+<rect x="468" y="546" width="148" height="62" fill="#EBF0EE" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="542" y="584" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#3F4946" text-anchor="middle">Hapus</text>
+<g id="Button_Buka Shift &amp; Masuk K"><rect x="152" y="676" width="464" height="56" fill="#006B5B" rx="28"/><text x="384.0" y="709.0" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Buka Shift &amp; Masuk Kasir</text></g>
+</g>
+</svg>

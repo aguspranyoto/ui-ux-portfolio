@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="800" viewBox="0 0 768 800">
+<rect x="0" y="0" width="768" height="800" fill="#F7FAF8" id="SurfaceBackground"/>
+<g id="AndroidStatusBar">
+<rect x="0" y="0" width="768" height="28" fill="#F1F5F3"/>
+<text x="16" y="18" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#3F4946" text-anchor="start">08:15 • Min, 6 Des</text>
+<text x="752" y="18" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#3F4946" text-anchor="end">Sinkron • Wi-Fi • 94%</text>
+</g>
+<g id="AndroidGestureBar">
+<rect x="0" y="782" width="768" height="18" fill="#F1F5F3"/>
+<rect x="330" y="789" width="108" height="4" fill="#6F7976" rx="2"/>
+</g>
+<g id="NavigationRail">
+<rect x="0" y="28" width="84" height="754" fill="#F1F5F3"/>
+<line x1="84" y1="28" x2="84" y2="782" stroke="#BFC9C5" stroke-width="1"/>
+<rect x="18" y="44" width="48" height="48" fill="#006B5B" rx="14" id="BrandLogo"/>
+<g transform="translate(31,57) scale(0.92)"><path d="M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.9 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4z" fill="#FFFFFF"/></g>
+<g id="NavItem_Kasir">
+<g transform="translate(32,122) scale(0.84)"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3h5v2h-5V6zm0 4h5v2h-5v-2zM7 6h3v6H7V6zm0 8h10v4H7v-4z" fill="#3F4946"/></g>
+<text x="42" y="164" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#3F4946" text-anchor="middle">Kasir</text>
+</g>
+<g id="NavItem_Riwayat">
+<rect x="14" y="184" width="56" height="32" fill="#CCE8E0" rx="16"/>
+<g transform="translate(32,190) scale(0.84)"><path d="M19.5 3.5L18 2l-1.5 1.5L15 2l-1.5 1.5L12 2l-1.5 1.5L9 2 7.5 3.5 6 2v14H3v3c0 1.66 1.34 3 3 3h12c1.66 0 3-1.34 3-3V2l-1.5 1.5zM15 20H6c-.55 0-1-.45-1-1v-1h10v2zm4-1c0 .55-.45 1-1 1s-1-.45-1-1v-3H8V5h11v14z" fill="#06201B"/></g>
+<text x="42" y="232" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#171D1B" text-anchor="middle">Riwayat</text>
+</g>
+<g id="NavItem_Produk">
+<g transform="translate(32,258) scale(0.84)"><path d="M20 2H4c-1 0-2 .9-2 2v3.01c0 .72.43 1.34 1 1.69V20c0 1.1 1.1 2 2 2h14c.9 0 2-.9 2-2V8.7c.57-.35 1-.97 1-1.69V4c0-1.1-1-2-2-2zm-5 12H9v-2h6v2zm5-7H4V4h16v3z" fill="#3F4946"/></g>
+<text x="42" y="300" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#3F4946" text-anchor="middle">Produk</text>
+</g>
+<g id="NavItem_Shift">
+<g transform="translate(32,326) scale(0.84)"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" fill="#3F4946"/></g>
+<text x="42" y="368" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#3F4946" text-anchor="middle">Shift</text>
+</g>
+<rect x="18" y="716" width="48" height="48" fill="#9CF4DE" rx="24" stroke="#BFC9C5" stroke-width="1"/>
+<text x="42" y="745" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#00201A" text-anchor="middle">RS</text>
+</g>
+<g id="MediumHistoryList">
+<line x1="394" y1="28" x2="394" y2="782" stroke="#BFC9C5" stroke-width="1"/>
+<text x="100" y="66" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#171D1B" text-anchor="start">Riwayat</text>
+<rect x="100" y="82" width="278" height="48" fill="#EBF0EE" rx="24"/>
+<g transform="translate(116,96) scale(0.8)"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#3F4946"/></g>
+<text x="144" y="111" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#3F4946" text-anchor="start">Cari pesanan...</text>
+<rect x="100" y="148" width="278" height="82" fill="#CCE8E0" rx="14" stroke="#006B5B" stroke-width="1"/>
+<text x="114" y="176" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171D1B" text-anchor="start">#KSR-0147</text>
+<g id="Badge_Lunas"><rect x="296" y="160" width="70" height="24" fill="#9CF4DE" rx="13"/><text x="331.0" y="177" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#00201A" text-anchor="middle">Lunas</text></g>
+<text x="114" y="210" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3F4946" text-anchor="start">08:08 • QRIS</text>
+<text x="364" y="210" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#171D1B" text-anchor="end">Rp 97.900</text>
+<rect x="100" y="242" width="278" height="82" fill="#FFFFFF" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="114" y="270" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171D1B" text-anchor="start">#KSR-0146</text>
+<g id="Badge_Lunas"><rect x="296" y="254" width="70" height="24" fill="#9CF4DE" rx="13"/><text x="331.0" y="271" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#00201A" text-anchor="middle">Lunas</text></g>
+<text x="114" y="304" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3F4946" text-anchor="start">07:54 • Tunai</text>
+<text x="364" y="304" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#171D1B" text-anchor="end">Rp 184.800</text>
+<rect x="100" y="336" width="278" height="82" fill="#FFFFFF" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="114" y="364" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171D1B" text-anchor="start">#KSR-0145</text>
+<g id="Badge_Pending"><rect x="296" y="348" width="70" height="24" fill="#FFDEA6" rx="13"/><text x="331.0" y="365" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#271900" text-anchor="middle">Pending</text></g>
+<text x="114" y="398" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3F4946" text-anchor="start">07:39 • QRIS</text>
+<text x="364" y="398" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#171D1B" text-anchor="end">Rp 81.400</text>
+<rect x="100" y="430" width="278" height="82" fill="#FFFFFF" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="114" y="458" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171D1B" text-anchor="start">#KSR-0144</text>
+<g id="Badge_Lunas"><rect x="296" y="442" width="70" height="24" fill="#9CF4DE" rx="13"/><text x="331.0" y="459" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#00201A" text-anchor="middle">Lunas</text></g>
+<text x="114" y="492" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3F4946" text-anchor="start">07:22 • Tunai</text>
+<text x="364" y="492" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#171D1B" text-anchor="end">Rp 158.400</text>
+<rect x="100" y="524" width="278" height="82" fill="#FFFFFF" rx="14" stroke="#BFC9C5" stroke-width="1"/>
+<text x="114" y="552" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171D1B" text-anchor="start">#KSR-0143</text>
+<g id="Badge_Batal"><rect x="296" y="536" width="70" height="24" fill="#FFDAD6" rx="13"/><text x="331.0" y="553" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#410002" text-anchor="middle">Batal</text></g>
+<text x="114" y="586" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3F4946" text-anchor="start">07:10 • Kartu</text>
+<text x="364" y="586" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#171D1B" text-anchor="end">Rp 39.600</text>
+</g>
+<g id="MediumHistoryDetail">
+<text x="414" y="68" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#171D1B" text-anchor="start">Pesanan #KSR-0147</text>
+<text x="414" y="88" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#3F4946" text-anchor="start">08:08 • Rina Sari • Meja 02</text>
+<g id="Badge_Lunas"><rect x="680" y="50" width="68" height="24" fill="#9CF4DE" rx="13"/><text x="714.0" y="67" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#00201A" text-anchor="middle">Lunas</text></g>
+<rect x="414" y="112" width="334" height="240" fill="#FFFFFF" rx="16" stroke="#BFC9C5" stroke-width="1"/>
+<text x="430" y="148" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#171D1B" text-anchor="start">2x Caffe Latte</text>
+<text x="732" y="148" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#171D1B" text-anchor="end">Rp 64.000</text>
+<text x="430" y="186" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#171D1B" text-anchor="start">1x Butter Croissant</text>
+<text x="732" y="186" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#171D1B" text-anchor="end">Rp 25.000</text>
+<text x="430" y="224" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#171D1B" text-anchor="start">Subtotal</text>
+<text x="732" y="224" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#171D1B" text-anchor="end">Rp 89.000</text>
+<text x="430" y="262" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#171D1B" text-anchor="start">PB1 (10%)</text>
+<text x="732" y="262" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#171D1B" text-anchor="end">Rp 8.900</text>
+<text x="430" y="300" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#171D1B" text-anchor="start">Total (QRIS)</text>
+<text x="732" y="300" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#171D1B" text-anchor="end">Rp 97.900</text>
+<g id="Button_Cetak Ulang"><rect x="414" y="372" width="162" height="48" fill="#CCE8E0" rx="24"/><text x="495.0" y="401.0" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#06201B" text-anchor="middle">Cetak Ulang</text></g>
+<g id="Button_Batalkan"><rect x="586" y="372" width="162" height="48" fill="#FFFFFF" rx="24" stroke="#BA1A1A" stroke-width="1"/><text x="667.0" y="401.0" font-family="Roboto, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#BA1A1A" text-anchor="middle">Batalkan</text></g>
+</g>
+</svg>
